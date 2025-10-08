@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "outDir": "dist/preload",
+    "rootDir": "src/preload",
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "src/preload",
+    "src/common"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

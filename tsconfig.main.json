@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "outDir": "dist/main",
+    "rootDir": "src/main",
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "src/main",
+    "src/common"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
